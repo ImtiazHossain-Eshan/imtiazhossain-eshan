@@ -19,9 +19,10 @@
 
 ### `whoami`
 
-AI Engineer and researcher (CS @ BRAC University) working across computer vision, NLP, deep learning, and the production systems around them. I train and evaluate models end to end and report the honest ceiling, the failure modes matter as much as the headline number.
+Computer Science student at BRAC University, Student Tutor for CSE110 (Java), and Branch Digital Transformation COMPASS Intern at BRAC Bank. I build software across full-stack web, Android, data analytics, and applied AI.
 
-- Researching **biometric privacy under generative editing** (working paper in preparation).
+- First author of **Obscrowd**, a biometric privacy paper accepted to **ICLR 2027** for poster presentation.
+- Building a grounded CSE110 tutor with LangGraph, MCP, and hybrid retrieval.
 - Shipping production platforms on a **zero-cost cloud budget**.
 - Everything, interactive AI playground and a RAG assistant included, lives at **[imtiazhossain.dev](https://imtiazhossain.dev)**.
 - Open to research collaborations, AI/ML engineering roles, and graduate opportunities.
@@ -32,12 +33,13 @@ AI Engineer and researcher (CS @ BRAC University) working across computer vision
 
 | Project | What it is | Links |
 | :-- | :-- | :-- |
-| **Brain Tumor Segmentation**<br/>![Dice](https://img.shields.io/badge/Dice-88.22%25-7CDFFF?style=flat-square&labelColor=11141A) ![Accuracy](https://img.shields.io/badge/Accuracy-97.50%25-7CDFFF?style=flat-square&labelColor=11141A) | U-Net + DenseNet on the BRISC 2025 MRI dataset | [![demo](https://img.shields.io/badge/demo-11141A?style=flat-square&logo=vercel&logoColor=7CDFFF)](https://imtiazhossain.dev/playground/brain-tumor) [![code](https://img.shields.io/badge/code-11141A?style=flat-square&logo=github&logoColor=white)](https://github.com/ImtiazHossain-Eshan/Brain-Tumor-Segmentation-Classification) |
-| **News Topic Classification**<br/>![macro-F1](https://img.shields.io/badge/macro--F1-0.9376-7CDFFF?style=flat-square&labelColor=11141A) | 27 experiments, TF-IDF through BERT | [![demo](https://img.shields.io/badge/demo-11141A?style=flat-square&logo=vercel&logoColor=7CDFFF)](https://imtiazhossain.dev/playground/news-classification) [![code](https://img.shields.io/badge/code-11141A?style=flat-square&logo=github&logoColor=white)](https://github.com/ImtiazHossain-Eshan/News-Headline-Topic-Classification) |
-| **AI-Text Detection**<br/>![HC3](https://img.shields.io/badge/HC3-97.40%25-7CDFFF?style=flat-square&labelColor=11141A) | 28 stylometric features + Random Forest | [![demo](https://img.shields.io/badge/demo-11141A?style=flat-square&logo=vercel&logoColor=7CDFFF)](https://imtiazhossain.dev/playground/text-detection) [![code](https://img.shields.io/badge/code-11141A?style=flat-square&logo=github&logoColor=white)](https://github.com/ImtiazHossain-Eshan/AI-Generated-Text-Detection) |
-| **Working paper — biometric privacy**<br/>![status](https://img.shields.io/badge/status-in%20preparation-5F6672?style=flat-square&labelColor=11141A) | Multi-face biometric unlinkability under generative editing | [![overview](https://img.shields.io/badge/overview-11141A?style=flat-square&logo=readthedocs&logoColor=7CDFFF)](https://imtiazhossain.dev/research) |
+| **Brain Tumor Segmentation** | U-Net segmentation and DenseNet classification on MRI | [Demo](https://imtiazhossain.dev/playground/brain-tumor) · [Code](https://github.com/ImtiazHossain-Eshan/Brain-Tumor-Segmentation-Classification) |
+| **News Topic Classification** | Comparative NLP experiments from TF-IDF to BERT | [Demo](https://imtiazhossain.dev/playground/news-classification) · [Code](https://github.com/ImtiazHossain-Eshan/News-Headline-Topic-Classification) |
+| **AI-Text Detection** | Stylometric features and Random Forest for generated text detection | [Demo](https://imtiazhossain.dev/playground/text-detection) · [Code](https://github.com/ImtiazHossain-Eshan/AI-Generated-Text-Detection) |
+| **Obscrowd** | ICLR 2027 accepted paper on joint face-localized identity protection under generative editing | [Research overview](https://imtiazhossain.dev/research) |
 | **BRACU Vault** | Verified study archive on a $0/mo Cloudflare stack | [![live](https://img.shields.io/badge/live-11141A?style=flat-square&logo=vercel&logoColor=7CDFFF)](https://www.bracuvault.me/) |
-| **Polaris** | AI academic strategist — structured LLM output + RAG | [![live](https://img.shields.io/badge/live-11141A?style=flat-square&logo=vercel&logoColor=7CDFFF)](https://polaris-zcq9.vercel.app/) [![code](https://img.shields.io/badge/code-11141A?style=flat-square&logo=github&logoColor=white)](https://github.com/ImtiazHossain-Eshan/Polaris) |
+| **Polaris** | Bengali-first academic strategist with structured AI roadmaps and retrieval | [Live](https://polaris-ai-academy.vercel.app/) · [Code](https://github.com/ImtiazHossain-Eshan/Polaris) |
+| **CSE110 Tutor Agent** | Grounded teaching assistant with LangGraph, MCP, and hybrid retrieval | [Live](https://st-imtiaz-t07.vercel.app) · [Code](https://github.com/ImtiazHossain-Eshan/student-tutor-imtiaz-hossain-t07-bracu/tree/main/agent) |
 
 ---
 
